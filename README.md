@@ -1,1 +1,1 @@
-3D first person shooter game based on a game.
+3D first person shooter game.
